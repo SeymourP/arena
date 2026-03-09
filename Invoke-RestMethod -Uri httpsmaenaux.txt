@@ -1,0 +1,12 @@
+Invoke-RestMethod -Uri "https://maenauxkjpjiokfjdcde.supabase.co/functions/v1/scrape-ufc" -Method POST -Headers @{"Authorization" = "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im1hZW5hdXhranBqaW9rZmpkY2RlIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI5OTQ1MDYsImV4cCI6MjA4ODU3MDUwNn0.sJAg8sBMCN_MWngy8fy6B_ZKsPqtyOW2pxp249RZ1SQ"; "Content-Type" = "application/json"} -Body "{}"
+
+
+
+Invoke-RestMethod -Uri "https://maenauxkjpjiokfjdcde.supabase.co/functions/v1/scrape-ufc?debug=true" -Method POST -Headers @{"Authorization" = "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im1hZW5hdXhranBqaW9rZmpkY2RlIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI5OTQ1MDYsImV4cCI6MjA4ODU3MDUwNn0.sJAg8sBMCN_MWngy8fy6B_ZKsPqtyOW2pxp249RZ1SQ"; "Content-Type" = "application/json"} -Body "{}" | ConvertTo-Json | Out-File -FilePath "debug.json"
+
+
+
+
+Invoke-RestMethod -Uri "https://maenauxkjpjiokfjdcde.supabase.co/functions/v1/scrape-ufc?debug=true" -Method POST -Headers @{"Authorization" = "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im1hZW5hdXhranBqaW9rZmpkY2RlIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI5OTQ1MDYsImV4cCI6MjA4ODU3MDUwNn0.sJAg8sBMCN_MWngy8fy6B_ZKsPqtyOW2pxp249RZ1SQ"; "Content-Type" = "application/json"} -Body "{}" | ConvertTo-Json -Depth 10 | Out-File -FilePath "debug.json" -Encoding utf8
+
+Invoke-RestMethod -Uri "https://maenauxkjpjiokfjdcde.supabase.co/functions/v1/scrape-ufc" -Method POST -Headers @{"Authorization" = "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im1hZW5hdXhranBqaW9rZmpkY2RlIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI5OTQ1MDYsImV4cCI6MjA4ODU3MDUwNn0.sJAg8sBMCN_MWngy8fy6B_ZKsPqtyOW2pxp249RZ1SQ"; "Content-Type" = "application/json"} -Body "{}"
